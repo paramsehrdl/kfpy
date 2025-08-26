@@ -1,13 +1,13 @@
-# kpy — Kafka Consumer CLI
+# kfpy — Kafka Consumer CLI
 
-`kpy` is a lightweight CLI tool for consuming messages from Confluent Kafka topics.
+`kfpy` is a lightweight CLI tool for consuming messages from Confluent Kafka topics.
 It supports logging, CSV persistence, and flexible offset control via timestamps.
 
 ---
 
 ## ✨ Features
 
-* 🔑 Automatic credentials handling (stored in `~/.kpy/.credentials`)
+* 🔑 Automatic credentials handling (stored in `~/.kfpy/.credentials`)
 * 📥 Consume from any Kafka topic with ease
 * 🕒 Start consuming from a given timestamp (in ms since epoch)
 * 📜 Log messages to `stderr` for real-time debugging
@@ -20,8 +20,8 @@ It supports logging, CSV persistence, and flexible offset control via timestamps
 Clone this repo and install dependencies:
 
 ```bash
-git clone https://github.com/your-org/kpy.git
-cd kpy
+git clone https://github.com/your-org/kfpy.git
+cd kfpy
 pip install -r requirements.txt
 ```
 
@@ -29,10 +29,10 @@ pip install -r requirements.txt
 
 ## 🔑 Credentials
 
-When run for the first time, `kpy` will prompt you for Kafka + Schema Registry credentials and save them at:
+When run for the first time, `kfpy` will prompt you for Kafka + Schema Registry credentials and save them at:
 
 ```
-~/.kpy/.credentials
+~/.kfpy/.credentials
 ```
 
 The file is JSON-formatted and includes:
@@ -52,7 +52,7 @@ The file is JSON-formatted and includes:
 ## 📖 Usage
 
 ```bash
-kpy --topic <topic-name> [options]
+kfpy --topic <topic-name> [options]
 ```
 
 ### Options
@@ -73,19 +73,19 @@ kpy --topic <topic-name> [options]
 Consume from a topic and just log messages:
 
 ```bash
-python kpy.py --topic my-topic --log-messages
+kfpy --topic my-topic --log-messages
 ```
 
 Consume from a specific timestamp and save to CSV:
 
 ```bash
-python kpy.py --topic my-topic --start-time 1724656000000 --save-to-csv
+kfpy --topic my-topic --start-time 1724656000000 --save-to-csv
 ```
 
 Consume and log, flushing CSV every 500 messages:
 
 ```bash
-python kpy.py --topic my-topic --log-messages --save-to-csv --csv-append-interval 500
+kfpy --topic my-topic --log-messages --save-to-csv --csv-append-interval 500
 ```
 
 ---
@@ -115,7 +115,7 @@ pip install confluent-kafka pandas
 
 ## 🛠️ Development
 
-* Code lives in `kpy.py`
+* Code lives in `kfpy.py`
 * Helper functions in `utils.py` (credentials, consumer creation, etc.)
 * Contributions welcome 🚀
 

@@ -1,5 +1,5 @@
 [project]
-name = "kpy"
+name = "kfpy"
 version = "0.1.0"
 description = "A CLI to process kafka messages."
 readme = "README.md"
@@ -12,11 +12,11 @@ dependencies = [
 requires-python = ">=3.12"
 
 [project.urls]
-Homepage = "https://github.com/paramsehdl/kpy"
-Issues = "https://github.com/paramsehdl/kpy/issues"
+Homepage = "https://github.com/paramsehdl/kfpy"
+Issues = "https://github.com/paramsehdl/kfpy/issues"
 
 [project.scripts]
-kpy = "kpy.cli:main"
+kfpy = "kfpy.cli:main"
 
 [tool.setuptools]
 license-files = []

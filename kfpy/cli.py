@@ -1,6 +1,6 @@
 import time
 import random
-from utils import *
+from kfpy.utils import *
 import argparse
 
 def consume_kafka_topic(topic: str, log_messages: bool, start_time: Optional[int], save_to_csv: bool, csv_append_interval: int, csv_file_path: Optional[str]) -> None:
