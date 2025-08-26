@@ -17,12 +17,8 @@ It supports logging, CSV persistence, and flexible offset control via timestamps
 
 ## 🚀 Installation
 
-Clone this repo and install dependencies:
-
 ```bash
-git clone https://github.com/your-org/kfpy.git
-cd kfpy
-pip install -r requirements.txt
+pip install --index-url https://test.pypi.org/simple/ kfpy
 ```
 
 ---
@@ -108,7 +104,7 @@ CSV format includes Kafka metadata + message value.
 Install with:
 
 ```bash
-pip install confluent-kafka pandas
+pip install --index-url https://test.pypi.org/simple/ kfpy
 ```
 
 ---
