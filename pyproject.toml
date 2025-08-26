@@ -1,0 +1,22 @@
+[project]
+name = "kpy"
+version = "0.1.0"
+description = "A CLI to process kafka messages."
+readme = "README.md"
+authors = [
+    { name="Param", email="param@dl.software" }
+]
+dependencies = [
+    "confluent-kafka>=2.11.1"
+]
+requires-python = ">=3.12"
+
+[project.urls]
+Homepage = "https://github.com/paramsehdl/kpy"
+Issues = "https://github.com/paramsehdl/kpy/issues"
+
+[project.scripts]
+kpy = "kpy.cli:main"
+
+[tool.setuptools]
+license-files = []
